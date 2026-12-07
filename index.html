@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -109,6 +108,8 @@ section{padding:70px 0}
 .package ul{list-style:none;margin:0 0 25px;flex:1}
 .package li{padding:9px 0;border-bottom:1px solid #ffffff12;color:#dce7f5;font-size:14px}
 .package li:before{content:"✓";color:#70b5ff;font-weight:bold;margin-right:9px}
+.package li.hl{background:#e9bd6722;border:1px solid var(--gold);border-radius:9px;color:var(--gold);font-weight:700;padding:10px 12px;margin:8px 0}
+.package li.hl:before{content:"★";color:var(--gold)}
 .package .btn{width:100%;text-align:center}
 .steps{
   display:grid;grid-template-columns:repeat(3,1fr);
@@ -132,11 +133,11 @@ section{padding:70px 0}
 .form-card>p{color:var(--muted);margin-bottom:20px;font-size:14px}
 .field{margin:17px 0}
 .field label{display:block;margin-bottom:7px;font-weight:600;font-size:14px}
-.field input{
+.field input,.field select{
   width:100%;padding:13px;border-radius:8px;
   border:1px solid #49627d;background:#09182a;color:white;
 }
-.field input:focus{outline:2px solid var(--blue)}
+.field input:focus,.field select:focus{outline:2px solid var(--blue)}
 .payment{
   background:#09182a;border:1px solid #385574;
   border-radius:10px;padding:18px;margin:20px 0;
@@ -232,48 +233,44 @@ footer{
       <article class="package">
         <h3 data-en="Starter" data-ar="ستارتر">Starter</h3>
         <div class="duration" data-en="3 Months Coaching" data-ar="متابعة لمدة ٣ شهور">3 Months Coaching</div>
-        <div class="price">EGP 3,000</div>
+        <div class="price">EGP 2,100</div>
         <ul>
-          <li data-en="Personalized workout plan" data-ar="جدول تمرين مخصص ليك">Personalized workout plan</li>
-          <li data-en="Personalized nutrition plan" data-ar="نظام غذائي مخصص ليك">Personalized nutrition plan</li>
-          <li data-en="Initial fitness assessment" data-ar="تقييم مبدئي لحالتك البدنية">Initial fitness assessment</li>
-          <li data-en="Weekly progress check-in" data-ar="متابعة أسبوعية للتقدم">Weekly progress check-in</li>
-          <li data-en="Progress tracking" data-ar="متابعة تطور النتائج">Progress tracking</li>
+          <li data-en="Nutrition OR Workout plan (you choose one)" data-ar="خطة تغذية أو خطة تمرين (تختار واحدة)">Nutrition OR Workout plan (you choose one)</li>
+          <li class="hl" data-en="Weekly follow-up" data-ar="متابعة أسبوعية">Weekly follow-up</li>
+          <li data-en="Initial assessment" data-ar="تقييم مبدئي">Initial assessment</li>
+          <li data-en="Progress tracking" data-ar="متابعة النتائج">Progress tracking</li>
+          <li data-en="Plan adjustments when needed" data-ar="تعديل الخطة عند الحاجة">Plan adjustments when needed</li>
         </ul>
-        <button class="btn" onclick="selectPackage('Starter',3000)" data-en="Choose Starter" data-ar="اختار ستارتر">Choose Starter</button>
+        <button class="btn" onclick="selectPackage('Starter',2100)" data-en="Choose Starter" data-ar="اختار ستارتر">Choose Starter</button>
       </article>
 
       <article class="package featured">
         <div class="tag" data-en="MOST POPULAR" data-ar="الأكثر طلباً">MOST POPULAR</div>
         <h3 data-en="Premium" data-ar="بريميوم">Premium</h3>
         <div class="duration" data-en="3 Months Coaching" data-ar="متابعة لمدة ٣ شهور">3 Months Coaching</div>
-        <div class="price">EGP 5,000</div>
+        <div class="price">EGP 2,900</div>
         <ul>
-          <li data-en="Everything in Starter" data-ar="كل مميزات باقة ستارتر">Everything in Starter</li>
-          <li data-en="Complete food alternatives e-book" data-ar="كتاب بدائل الأكل">Complete food alternatives e-book</li>
-          <li data-en="Direct contact with Shady Allam" data-ar="تواصل مباشر مع شادي علام">Direct contact with Shady Allam</li>
-          <li data-en="Weekly one-on-one coaching call" data-ar="مكالمة متابعة أسبوعية">Weekly one-on-one coaching call</li>
-          <li data-en="Weekly progress review" data-ar="مراجعة أسبوعية للتقدم">Weekly progress review</li>
-          <li data-en="Training and nutrition adjustments" data-ar="تعديلات على التمرين والتغذية">Training and nutrition adjustments</li>
-          <li data-en="Supplement guidance" data-ar="إرشادات المكملات الغذائية">Supplement guidance</li>
+          <li data-en="Nutrition plan + Workout plan" data-ar="خطة تغذية + خطة تمرين">Nutrition plan + Workout plan</li>
+          <li class="hl" data-en="Weekly follow-up" data-ar="متابعة أسبوعية">Weekly follow-up</li>
+          <li data-en="Initial assessment" data-ar="تقييم مبدئي">Initial assessment</li>
+          <li data-en="Progress tracking" data-ar="متابعة النتائج">Progress tracking</li>
+          <li data-en="Plan adjustments when needed" data-ar="تعديل الخطة عند الحاجة">Plan adjustments when needed</li>
         </ul>
-        <button class="btn" onclick="selectPackage('Premium',5000)" data-en="Choose Premium" data-ar="اختار بريميوم">Choose Premium</button>
+        <button class="btn" onclick="selectPackage('Premium',2900)" data-en="Choose Premium" data-ar="اختار بريميوم">Choose Premium</button>
       </article>
 
       <article class="package">
         <h3 data-en="Elite" data-ar="إيليت">Elite</h3>
         <div class="duration" data-en="3 Months Coaching" data-ar="متابعة لمدة ٣ شهور">3 Months Coaching</div>
-        <div class="price">EGP 7,000</div>
+        <div class="price">EGP 4,900</div>
         <ul>
-          <li data-en="Everything in Premium" data-ar="كل مميزات باقة بريميوم">Everything in Premium</li>
-          <li data-en="Unlimited diet adjustments" data-ar="تعديلات غير محدودة على النظام الغذائي">Unlimited diet adjustments</li>
-          <li data-en="Priority WhatsApp support" data-ar="أولوية في الرد على واتساب">Priority WhatsApp support</li>
-          <li data-en="Personalized weekly strategy review" data-ar="مراجعة أسبوعية للخطة">Personalized weekly strategy review</li>
-          <li data-en="Exercise video reviews" data-ar="مراجعة فيديوهات أداء التمارين">Exercise video reviews</li>
-          <li data-en="Personalized meal recommendations" data-ar="اقتراحات وجبات مخصصة">Personalized meal recommendations</li>
-          <li data-en="Monthly progress analysis" data-ar="تحليل شهري للتقدم">Monthly progress analysis</li>
+          <li data-en="Nutrition plan + Workout plan" data-ar="خطة تغذية + خطة تمرين">Nutrition plan + Workout plan</li>
+          <li class="hl" data-en="Daily follow-up" data-ar="متابعة يومية">Daily follow-up</li>
+          <li data-en="Initial assessment" data-ar="تقييم مبدئي">Initial assessment</li>
+          <li data-en="Progress tracking" data-ar="متابعة النتائج">Progress tracking</li>
+          <li data-en="Plan adjustments when needed" data-ar="تعديل الخطة عند الحاجة">Plan adjustments when needed</li>
         </ul>
-        <button class="btn" onclick="selectPackage('Elite',7000)" data-en="Choose Elite" data-ar="اختار إيليت">Choose Elite</button>
+        <button class="btn" onclick="selectPackage('Elite',4900)" data-en="Choose Elite" data-ar="اختار إيليت">Choose Elite</button>
       </article>
     </div>
   </div>
@@ -333,6 +330,14 @@ footer{
           <input id="phone" type="tel" placeholder="e.g. 01012345678" required>
         </div>
 
+        <div class="field" id="planChoiceField" style="display:none">
+          <label for="planChoice" data-en="Which plan do you want?" data-ar="عايز أنهي خطة؟">Which plan do you want?</label>
+          <select id="planChoice">
+            <option value="Nutrition" data-en="Nutrition plan" data-ar="خطة تغذية">Nutrition plan</option>
+            <option value="Workout" data-en="Workout plan" data-ar="خطة تمرين">Workout plan</option>
+          </select>
+        </div>
+
         <div class="field">
           <label for="receipt" data-en="Payment Screenshot (Required)" data-ar="صورة إثبات الدفع (مطلوبة)">Payment Screenshot (Required)</label>
           <input id="receipt" type="file" accept="image/*" required>
@@ -389,6 +394,8 @@ function selectPackage(name, price){
   document.getElementById("selectedAmount").textContent =
     "EGP " + price.toLocaleString("en-US");
 
+  document.getElementById("planChoiceField").style.display = name === "Starter" ? "block" : "none";
+
   document.getElementById("registration").scrollIntoView({behavior:"smooth"});
 }
 
@@ -426,9 +433,13 @@ document.getElementById("registrationForm").addEventListener("submit", function(
     ? ({Starter:"ستارتر",Premium:"بريميوم",Elite:"إيليت"}[chosenPackage])
     : chosenPackage;
 
+  const pc = document.getElementById("planChoice").value;
+  const planAr = chosenPackage === "Starter" ? `\nالخطة: ${pc === "Nutrition" ? "تغذية" : "تمرين"}` : "";
+  const planEn = chosenPackage === "Starter" ? `\nPlan: ${pc} plan` : "";
+
   const message = currentLanguage === "ar"
-    ? `مرحباً شادي، أريد إكمال التسجيل في برنامج Healthy Life.\n\nالباقة: ${packageName}\nالمدة: ٣ شهور\nالمبلغ: ${chosenPrice} جنيه\nرقم الموبايل: ${phone}\n\nسأرفق صورة إثبات الدفع في هذه المحادثة.`
-    : `Hello Shady, I would like to complete my Healthy Life coaching registration.\n\nPackage: ${packageName}\nDuration: 3 months\nAmount: EGP ${chosenPrice}\nPhone number: ${phone}\n\nI will attach my payment screenshot in this chat.`;
+    ? `مرحباً شادي، أريد إكمال التسجيل في برنامج Healthy Life.\n\nالباقة: ${packageName}${planAr}\nالمدة: ٣ شهور\nالمبلغ: ${chosenPrice} جنيه\nرقم الموبايل: ${phone}\n\nسأرفق صورة إثبات الدفع في هذه المحادثة.`
+    : `Hello Shady, I would like to complete my Healthy Life coaching registration.\n\nPackage: ${packageName}${planEn}\nDuration: 3 months\nAmount: EGP ${chosenPrice}\nPhone number: ${phone}\n\nI will attach my payment screenshot in this chat.`;
 
   const whatsappURL = "https://wa.me/201003223027?text=" + encodeURIComponent(message);
   window.open(whatsappURL, "_blank");
