@@ -228,7 +228,7 @@ footer{
   <div class="container">
     <div class="section-title">
       <h2 data-en="Choose Your Coaching Package" data-ar="اختار باقة المتابعة">Choose Your Coaching Package</h2>
-      <p data-en="All packages include 3 months of coaching." data-ar="كل الباقات مدتها ٣ شهور.">All packages include 3 months of coaching.</p>
+      <p data-en="All packages include 1 month of coaching." data-ar="كل الباقات مدتها شهر واحد.">All packages include 1 month of coaching.</p>
     </div>
 
     <div class="package-grid">
@@ -237,8 +237,8 @@ footer{
         <h3 data-en="Starter" data-ar="ستارتر">Starter</h3>
           <span class="pkg-sub" data-en="Nutrition OR Workout plan" data-ar="خطة تغذية أو تمرين">Nutrition OR Workout plan</span>
         </div>
-        <div class="duration" data-en="3 Months Coaching" data-ar="متابعة لمدة ٣ شهور">3 Months Coaching</div>
-        <div class="price">EGP 2,100</div>
+        <div class="duration" data-en="1 Month Coaching" data-ar="متابعة لمدة شهر">1 Month Coaching</div>
+        <div class="price">EGP 1,200</div>
         <ul>
           <li data-en="Nutrition OR Workout plan (you choose one)" data-ar="خطة تغذية أو خطة تمرين (تختار واحدة)">Nutrition OR Workout plan (you choose one)</li>
           <li class="hl" data-en="Weekly follow-up" data-ar="متابعة أسبوعية">Weekly follow-up</li>
@@ -246,7 +246,7 @@ footer{
           <li data-en="Progress tracking" data-ar="متابعة النتائج">Progress tracking</li>
           <li data-en="Plan adjustments when needed" data-ar="تعديل الخطة عند الحاجة">Plan adjustments when needed</li>
         </ul>
-        <button class="btn" onclick="selectPackage('Starter',2100)" data-en="Choose Starter" data-ar="اختار ستارتر">Choose Starter</button>
+        <button class="btn" onclick="selectPackage('Starter',1200)" data-en="Choose Starter" data-ar="اختار ستارتر">Choose Starter</button>
       </article>
 
       <article class="package featured">
@@ -255,8 +255,8 @@ footer{
         <h3 data-en="Premium" data-ar="بريميوم">Premium</h3>
           <span class="pkg-sub" data-en="Nutrition + Workout plan" data-ar="خطة تغذية + تمرين">Nutrition + Workout plan</span>
         </div>
-        <div class="duration" data-en="3 Months Coaching" data-ar="متابعة لمدة ٣ شهور">3 Months Coaching</div>
-        <div class="price">EGP 2,900</div>
+        <div class="duration" data-en="1 Month Coaching" data-ar="متابعة لمدة شهر">1 Month Coaching</div>
+        <div class="price">EGP 1,500</div>
         <ul>
           <li data-en="Nutrition plan + Workout plan" data-ar="خطة تغذية + خطة تمرين">Nutrition plan + Workout plan</li>
           <li class="hl" data-en="Weekly follow-up" data-ar="متابعة أسبوعية">Weekly follow-up</li>
@@ -264,7 +264,7 @@ footer{
           <li data-en="Progress tracking" data-ar="متابعة النتائج">Progress tracking</li>
           <li data-en="Plan adjustments when needed" data-ar="تعديل الخطة عند الحاجة">Plan adjustments when needed</li>
         </ul>
-        <button class="btn" onclick="selectPackage('Premium',2900)" data-en="Choose Premium" data-ar="اختار بريميوم">Choose Premium</button>
+        <button class="btn" onclick="selectPackage('Premium',1500)" data-en="Choose Premium" data-ar="اختار بريميوم">Choose Premium</button>
       </article>
 
       <article class="package">
@@ -272,8 +272,8 @@ footer{
         <h3 data-en="Elite" data-ar="إيليت">Elite</h3>
           <span class="pkg-sub" data-en="Nutrition + Workout plan" data-ar="خطة تغذية + تمرين">Nutrition + Workout plan</span>
         </div>
-        <div class="duration" data-en="3 Months Coaching" data-ar="متابعة لمدة ٣ شهور">3 Months Coaching</div>
-        <div class="price">EGP 4,900</div>
+        <div class="duration" data-en="1 Month Coaching" data-ar="متابعة لمدة شهر">1 Month Coaching</div>
+        <div class="price">EGP 2,400</div>
         <ul>
           <li data-en="Nutrition plan + Workout plan" data-ar="خطة تغذية + خطة تمرين">Nutrition plan + Workout plan</li>
           <li class="hl" data-en="Daily follow-up" data-ar="متابعة يومية">Daily follow-up</li>
@@ -281,7 +281,7 @@ footer{
           <li data-en="Progress tracking" data-ar="متابعة النتائج">Progress tracking</li>
           <li data-en="Plan adjustments when needed" data-ar="تعديل الخطة عند الحاجة">Plan adjustments when needed</li>
         </ul>
-        <button class="btn" onclick="selectPackage('Elite',4900)" data-en="Choose Elite" data-ar="اختار إيليت">Choose Elite</button>
+        <button class="btn" onclick="selectPackage('Elite',2400)" data-en="Choose Elite" data-ar="اختار إيليت">Choose Elite</button>
       </article>
     </div>
   </div>
@@ -449,8 +449,8 @@ document.getElementById("registrationForm").addEventListener("submit", function(
   const planEn = chosenPackage === "Starter" ? `\nPlan: ${pc} plan` : "";
 
   const message = currentLanguage === "ar"
-    ? `مرحباً شادي، أريد إكمال التسجيل في برنامج Healthy Life.\n\nالباقة: ${packageName}${planAr}\nالمدة: ٣ شهور\nالمبلغ: ${chosenPrice} جنيه\nرقم الموبايل: ${phone}\n\nسأرفق صورة إثبات الدفع في هذه المحادثة.`
-    : `Hello Shady, I would like to complete my Healthy Life coaching registration.\n\nPackage: ${packageName}${planEn}\nDuration: 3 months\nAmount: EGP ${chosenPrice}\nPhone number: ${phone}\n\nI will attach my payment screenshot in this chat.`;
+    ? `مرحباً شادي، أريد إكمال التسجيل في برنامج Healthy Life.\n\nالباقة: ${packageName}${planAr}\nالمدة: شهر واحد\nالمبلغ: ${chosenPrice} جنيه\nرقم الموبايل: ${phone}\n\nسأرفق صورة إثبات الدفع في هذه المحادثة.`
+    : `Hello Shady, I would like to complete my Healthy Life coaching registration.\n\nPackage: ${packageName}${planEn}\nDuration: 1 month\nAmount: EGP ${chosenPrice}\nPhone number: ${phone}\n\nI will attach my payment screenshot in this chat.`;
 
   const whatsappURL = "https://wa.me/201003223027?text=" + encodeURIComponent(message);
   window.open(whatsappURL, "_blank");
