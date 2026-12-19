@@ -76,11 +76,11 @@ section{padding:70px 0}
 .section-title h2{font-size:clamp(27px,4vw,38px);margin-bottom:8px}
 .section-title p{color:var(--muted)}
 .video-box{
-  max-width:850px;margin:auto;background:#000;
+  max-width:340px;margin:auto;background:#000;
   border:1px solid #294563;border-radius:15px;overflow:hidden;
-  aspect-ratio:16/9;
+  aspect-ratio:9/16;
 }
-.video-box iframe{width:100%;height:100%;border:0}
+.video-box video{width:100%;height:100%;object-fit:contain;display:block;background:#000}
 .video-placeholder{
   height:100%;display:grid;place-items:center;
   color:var(--muted);text-align:center;padding:20px;
@@ -211,13 +211,8 @@ footer{
     </div>
 
     <div class="video-box">
-      <!-- Replace YOUR_YOUTUBE_VIDEO_ID with your actual YouTube video ID -->
-      <iframe
-        src="https://www.youtube-nocookie.com/embed/YOUR_YOUTUBE_VIDEO_ID"
-        title="Shady Allam Introduction Video"
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-        allowfullscreen>
-      </iframe>
+      <!-- Upload your video to the repository with the name intro.mp4 -->
+      <video src="intro.mp4" controls playsinline preload="metadata" title="Shady Allam Introduction Video"></video>
     </div>
     <div style="text-align:center;margin-top:25px">
       <a href="#packages" class="btn" data-en="Choose Your Package" data-ar="اختار باقتك">Choose Your Package</a>
