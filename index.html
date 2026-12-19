@@ -212,7 +212,7 @@ footer{
 
     <div class="video-box">
       <!-- Upload your video to the repository with the name intro.mp4 -->
-      <video controls playsinline preload="metadata" title="Shady Allam Introduction Video">
+      <video controls playsinline preload="metadata" poster="cover.jpg" title="Shady Allam Introduction Video">
         <source src="intro.mp4" type="video/mp4">
         <source src="intro.mp4.MP4" type="video/mp4">
       </video>
@@ -408,22 +408,6 @@ function selectPackage(name, price){
 
   document.getElementById("registration").scrollIntoView({behavior:"smooth"});
 }
-
-/* Video cover: show the frame at 3 seconds, then play from the start */
-(function(){
-  const v = document.querySelector(".video-box video");
-  if(!v) return;
-  const COVER = 3;
-  v.addEventListener("loadedmetadata", function(){
-    if(v.duration > COVER && v.currentTime === 0) v.currentTime = COVER;
-  });
-  v.addEventListener("play", function(){
-    if(!v.dataset.started){
-      v.dataset.started = "1";
-      if(Math.abs(v.currentTime - COVER) < 0.5) v.currentTime = 0;
-    }
-  });
-})();
 
 function copyNumber(){
   navigator.clipboard.writeText("01003223027").then(() => {
