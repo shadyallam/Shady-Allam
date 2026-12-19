@@ -212,7 +212,10 @@ footer{
 
     <div class="video-box">
       <!-- Upload your video to the repository with the name intro.mp4 -->
-      <video src="intro.mp4" controls playsinline preload="metadata" title="Shady Allam Introduction Video"></video>
+      <video controls playsinline preload="metadata" title="Shady Allam Introduction Video">
+        <source src="intro.mp4" type="video/mp4">
+        <source src="intro.mp4.MP4" type="video/mp4">
+      </video>
     </div>
     <div style="text-align:center;margin-top:25px">
       <a href="#packages" class="btn" data-en="Choose Your Package" data-ar="اختار باقتك">Choose Your Package</a>
